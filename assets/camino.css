@@ -9,6 +9,7 @@
 .camino-firma{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--ash);margin:0 0 10px}
 .camino-titulo h1{font-size:clamp(44px,12vw,88px);line-height:.95;margin:0}
 .camino-titulo .sub{color:var(--ash);font-size:17px;margin:14px auto 0;max-width:30ch}
+.camino-titulo .problema{color:var(--pebble);font-size:15px;line-height:1.55;margin:12px auto 0;max-width:38ch}
 
 .mitades{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:28px 16px 8px;max-width:720px;width:100%;margin:0 auto;box-sizing:border-box}
 .mitad{display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:170px;padding:20px 18px;
